@@ -1,52 +1,34 @@
 # Sledge
 
-**Talk is cheap. Sledge with stakes.**
+Sledge brings prediction markets to group chats. Create a custom pool, back a side, or combine picks on a ticket you can own and fund with friends. Sledge runs on **Solana devnet with test USDC** and sponsors transaction fees.
 
-Sledge is for cricket and football group chats where friends already bet with each other. They argue about who holds the money, and someone always "forgets" to pay. In Sledge, somebody asks *"Will Kohli score 50 today?"* and friends back Yes or No. A Solana program holds the pot and pays the winners. There's no house, no bookie, and nobody holding the cash or chasing payments after the match.
+[Home](https://sledgeup.vercel.app) · [Try Sledge](https://sledgeup.vercel.app/app) · [Technical walkthrough](https://gist.github.com/ManiBAJPAI22/37969499448b5dad114098309824e5bb) · [Program on Solana Explorer](https://explorer.solana.com/address/6r2eQFQed2DD9PzfgQ3cf5SUkQC5JS4tsfgLw1xkaQR3?cluster=devnet) · [Devnet stats](https://sledgeup.vercel.app/stats)
+
+![Sledge Explore with public pools and parlays](https://raw.githubusercontent.com/SledgeUp/sledge-frontend/e07f1f7b6e1a99a37f69d83c54d8cdb64f796c95/explore.jpg)
 
 ## What you can do
 
-- **Pools.** Ask a Yes/No question about the match. Winners split the losing side in proportion to their stakes, and a correct pick never returns less than its stake.
-- **Live micro-pools.** Minute-long questions during play: *"10+ runs this over?"*, *"Goal in the next 10 minutes?"*
-- **Parlays.** Stack 2 to 10 legs. Tickets that hit every leg split the pot. Buy a ticket alone, or split one with friends, each paying their share.
-- **Team competitions.** Answer a set of questions as a team, and the best score takes the pot.
-- **Stake from the chat.** Every pool can be shared as a Solana Blink.
-- **No SOL needed.** Sledge pays the network fees, and your first stake comes with free test USDC.
+- **Bring your group.** Start a public or invite-only group with chat and dedicated match rooms. Switch between Chat and Pools and open market announcements directly from chat.
+- **Create a pool.** Ask a Yes/No question and set the source, close time and objection window. Winners share the losing side proportionally after fees. Follow the stake distribution or share a pool as a Solana Action. [Example pool](https://sledgeup.vercel.app/pool/3GTcEoLqC6whs5ShsMXpX9a1YPA4rY3wtMwFeecBLHYw)
+- **Co-own a parlay.** Combine 2–10 questions and choose whether every pick must hit or the highest score wins. Up to five owners can fund one ticket. The program locks the ticket when everyone pays and splits any prize by contribution.
+- **Watch together.** Matchday watch-alongs combine video, a cricket scorecard, chat, reactions and host-created quick pools. Public Explore also lists pools, parlays, and replay rooms.
 
-## How a result is settled
+## How settlement works
 
-1. After the match, the resolver proposes the result.
-2. Anyone with money in the pool can object while the window is open. Disputes go to an arbiter.
-3. If the resolver goes silent, the pool is voided and everyone is refunded.
-4. The program pays every winner automatically. Splits round down, and the leftover micro-units go to a disclosed treasury account.
+Users sign in and approve transactions with their Solana wallets. A fee-paying relayer can top up eligible wallets with test USDC. Custom results are proposed by the creator. For supported football pools, Sledge reads football-data.org and commits an evidence hash on-chain. Participants can object, with disputes handled by an arbiter. A scheduled keeper uses Helius RPC to finalize pools and send payouts from program-controlled vaults.
 
-## Live on Solana devnet
+## Verified on devnet
 
-| | |
-| --- | --- |
-| Program | [`6r2eQFQed2DD9PzfgQ3cf5SUkQC5JS4tsfgLw1xkaQR3`](https://explorer.solana.com/address/6r2eQFQed2DD9PzfgQ3cf5SUkQC5JS4tsfgLw1xkaQR3?cluster=devnet) |
-| Test USDC | [`CLtCRJ2tAqnGaVZ1hoFbVVrHKZ77nNkp4RvMypvnwm2F`](https://explorer.solana.com/address/CLtCRJ2tAqnGaVZ1hoFbVVrHKZ77nNkp4RvMypvnwm2F?cluster=devnet) |
+- **One ticket, two owners.** Two rehearsal wallets funded a 10 test USDC ticket that hit all three picks. It was the only funded ticket and each owner received 5. [Host payout](https://explorer.solana.com/tx/5dksbeNRceVwMHEeCpM5a7PTdno2bCiqH4JgRyLFwpKnjuz92mXxMv62TgoCaPcHdoYGjyxG9KpBTBztMJcptbrW?cluster=devnet) · [Friend payout](https://explorer.solana.com/tx/3ndaAfkivuUg1jKWmDie7HTpDTt76bhbJrbCDu7vuNCwsWkJcrW1UEWDAHFpNX6q7WRfKrsxEbPv43DoD8v2qEWw?cluster=devnet)
+- **Custom pool.** Two wallets backed opposite sides with 5 each. The creator proposed Yes and the keeper paid 10 test USDC to the winning wallet. [Pool payout](https://explorer.solana.com/tx/58UVBy8oWbcwPBcjYmMvyn1sANccGQ8QdNzqXmAkTRACXSiA4XmeUYBa8HHKTtLNas2Wu92gVK2GBLJxkQGWiAgN?cluster=devnet)
+- **Official football data.** The Feyenoord proposal includes a SHA-256 evidence hash in its Solana transaction memo. [Proposal](https://explorer.solana.com/tx/9XB3UFH2wuNoZYdVfVh2tYdt9pku14279Y4SKC1WY7g3Y1xe3F3P5VGyPcf6nCH8Z1jz7oPygHah5wjJpCp1vst?cluster=devnet)
 
-Sledge runs on devnet with test USDC only. Real-money play is out of scope.
-
-## Why Solana
-
-- **Speed and cost.** Live micro-pools open and close within one over, which needs fast confirmation and sub-cent fees.
-- **Blinks.** Friends can stake straight from a link in the group chat.
-- **Sponsored fees.** A relayer pays the fees, so nobody needs to hold SOL.
-- **Rent back on claim.** Account rent is returned when you claim, so a $1 stake still makes sense.
+The team seeded public demo markets and activity for the Solana Foundation’s Perps and Prediction Markets hackathon.
 
 ## Repositories
 
-| Repository | What it is |
+| Repository | Role |
 | --- | --- |
-| [sledge-svm](https://github.com/SledgeUp/sledge-svm) | The Solana program (Anchor): pools, live micro-pools, parlays and competitions, tested with LiteSVM |
-| sledge-backend (private) | The API, the relayer (sponsored fees and the test-USDC faucet), the keeper that pays winners, and the chain adapters |
-| sledge-frontend (private) | The web app |
-| sledge-evm (private) | The EVM contract system, for a later Base release |
-
-Earlier work, from the Vertigo project, is archived.
-
----
-
-Built for the Solana Foundation's *Perps and Prediction Markets* hackathon, December 2026.
+| [Frontend](https://github.com/SledgeUp/sledge-frontend) | Groups, match rooms, pools, parlays and watch-alongs |
+| [Backend](https://github.com/SledgeUp/sledge-backend) | API, receipt verification, sponsored fees, resolution and settlement jobs |
+| [Solana program](https://github.com/SledgeUp/sledge-svm) | On-chain vaults, stakes, funding, scoring and payouts |
