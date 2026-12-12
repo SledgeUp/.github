@@ -2,7 +2,7 @@
 
 Sledge brings prediction markets to group chats. Create a custom pool, back a side, or combine picks on a ticket you can own and fund with friends. Sledge runs on **Solana devnet with test USDC** and sponsors transaction fees.
 
-[Home](https://sledgeup.vercel.app) · [Try Sledge](https://sledgeup.vercel.app/app) · [Technical walkthrough](https://gist.github.com/ManiBAJPAI22/37969499448b5dad114098309824e5bb) · [Program on Solana Explorer](https://explorer.solana.com/address/6r2eQFQed2DD9PzfgQ3cf5SUkQC5JS4tsfgLw1xkaQR3?cluster=devnet) · [Devnet stats](https://sledgeup.vercel.app/stats)
+[Home](https://sledgeup.vercel.app) · [Try Sledge](https://sledgeup.vercel.app/app) · [User Guide](https://sledgeup.mintlify.site/guide/first-prediction) · [Technical Docs](https://sledgeup.mintlify.site/technical/architecture) · [Technical walkthrough](https://gist.github.com/ManiBAJPAI22/37969499448b5dad114098309824e5bb) · [Program on Solana Explorer](https://explorer.solana.com/address/6r2eQFQed2DD9PzfgQ3cf5SUkQC5JS4tsfgLw1xkaQR3?cluster=devnet) · [Devnet stats](https://sledgeup.vercel.app/stats)
 
 ![Sledge Explore with public pools and parlays](https://raw.githubusercontent.com/SledgeUp/sledge-frontend/e07f1f7b6e1a99a37f69d83c54d8cdb64f796c95/explore.jpg)
 
