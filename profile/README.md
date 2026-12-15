@@ -1,15 +1,15 @@
 # Sledge
 
-Sledge brings prediction markets to group chats. Create a custom pool, back a side, or combine picks on a ticket you can own and fund with friends. Sledge runs on **Solana devnet with test USDC** and sponsors transaction fees.
+![Sledge. Predict with your people.](assets/rally-header.png)
 
-[Home](https://sledgeup.vercel.app) · [Try Sledge](https://sledgeup.vercel.app/app) · [User Guide](https://sledgeup.mintlify.site/guide/first-prediction) · [Technical Docs](https://sledgeup.mintlify.site/technical/architecture) · [Technical walkthrough](https://gist.github.com/ManiBAJPAI22/37969499448b5dad114098309824e5bb) · [Program on Solana Explorer](https://explorer.solana.com/address/6r2eQFQed2DD9PzfgQ3cf5SUkQC5JS4tsfgLw1xkaQR3?cluster=devnet) · [Devnet stats](https://sledgeup.vercel.app/stats)
+Sledge is a social prediction app for groups of friends. Create a custom pool, back a side, or combine picks on a ticket you can own and fund with friends. Sledge runs on **Solana devnet with test USDC** and sponsors transaction fees.
 
-![Sledge Explore with public pools and parlays](https://raw.githubusercontent.com/SledgeUp/sledge-frontend/e07f1f7b6e1a99a37f69d83c54d8cdb64f796c95/explore.jpg)
+[Home](https://sledge.live) · [Try Sledge](https://sledge.live/app) · [User Guide](https://sledgeup.mintlify.site/guide/first-prediction) · [Technical Docs](https://sledgeup.mintlify.site/technical/architecture) · [Technical walkthrough](https://gist.github.com/ManiBAJPAI22/37969499448b5dad114098309824e5bb) · [Program on Solana Explorer](https://explorer.solana.com/address/6r2eQFQed2DD9PzfgQ3cf5SUkQC5JS4tsfgLw1xkaQR3?cluster=devnet) · [Devnet stats](https://sledge.live/stats) · [@Sledge_Live](https://x.com/Sledge_Live)
 
 ## What you can do
 
 - **Bring your group.** Start a public or invite-only group with chat and dedicated match rooms. Switch between Chat and Pools and open market announcements directly from chat.
-- **Create a pool.** Ask a Yes/No question and set the source, close time and objection window. Winners share the losing side proportionally after fees. Follow the stake distribution or share a pool as a Solana Action. [Example pool](https://sledgeup.vercel.app/pool/3GTcEoLqC6whs5ShsMXpX9a1YPA4rY3wtMwFeecBLHYw)
+- **Create a pool.** Ask a Yes/No question and set the source, close time and objection window. Winners share the losing side proportionally after fees. Follow the stake distribution or share a pool as a Solana Action. [Example pool](https://sledge.live/pool/3GTcEoLqC6whs5ShsMXpX9a1YPA4rY3wtMwFeecBLHYw)
 - **Co-own a parlay.** Combine 2–10 questions and choose whether every pick must hit or the highest score wins. Up to five owners can fund one ticket. The program locks the ticket when everyone pays and splits any prize by contribution.
 - **Watch together.** Matchday watch-alongs combine video, a cricket scorecard, chat, reactions and host-created quick pools. Public Explore also lists pools, parlays, and replay rooms.
 
@@ -32,3 +32,4 @@ The team seeded public demo markets and activity for the Solana Foundation’s P
 | [Frontend](https://github.com/SledgeUp/sledge-frontend) | Groups, match rooms, pools, parlays and watch-alongs |
 | [Backend](https://github.com/SledgeUp/sledge-backend) | API, receipt verification, sponsored fees, resolution and settlement jobs |
 | [Solana program](https://github.com/SledgeUp/sledge-svm) | On-chain vaults, stakes, funding, scoring and payouts |
+| [Docs](https://github.com/SledgeUp/sledge-docs) | User guides and technical reference |
