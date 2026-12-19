@@ -4,18 +4,21 @@
 
 Sledge is a social prediction app for groups of friends. Create a custom pool, back a side, or combine picks on a ticket you can own and fund with friends. Sledge runs on **Solana devnet with test USDC** and sponsors transaction fees.
 
-[Home](https://sledge.live) · [Try Sledge](https://sledge.live/app) · [User Guide](https://sledgeup.mintlify.site/guide/first-prediction) · [Technical Docs](https://sledgeup.mintlify.site/technical/architecture) · [Technical walkthrough](https://gist.github.com/ManiBAJPAI22/37969499448b5dad114098309824e5bb) · [Program on Solana Explorer](https://explorer.solana.com/address/6r2eQFQed2DD9PzfgQ3cf5SUkQC5JS4tsfgLw1xkaQR3?cluster=devnet) · [Devnet stats](https://sledge.live/stats) · [@Sledge_Live](https://x.com/Sledge_Live)
+[Home](https://sledge.live) · [Try Sledge](https://sledge.live/app) · [App tour](https://sledgeup.mintlify.site/guide/app-tour) · [User Guide](https://sledgeup.mintlify.site/guide/first-prediction) · [Technical Docs](https://sledgeup.mintlify.site/technical/architecture) · [Technical walkthrough](https://gist.github.com/ManiBAJPAI22/37969499448b5dad114098309824e5bb) · [Program on Solana Explorer](https://explorer.solana.com/address/6r2eQFQed2DD9PzfgQ3cf5SUkQC5JS4tsfgLw1xkaQR3?cluster=devnet) · [Devnet stats](https://sledge.live/stats) · [@Sledge_Live](https://x.com/Sledge_Live)
 
 ## What you can do
 
-- **Bring your group.** Start a public or invite-only group with chat and dedicated match rooms. Switch between Chat and Pools and open market announcements directly from chat.
+- **Explore and try it out.** Try sample picks and ticket splits on the landing page. In the app, browse featured pools, In play and Most played, or save a pool for later.
+
+- **Bring your group.** Start a public or invite-only group with chat and dedicated match rooms. Open chat, matchdays, standings, competitions and shared slips from the group sidebar. In a dedicated room, switch between Chat and Pools.
 - **Create a pool.** Ask a Yes/No question and set the source, close time and objection window. Winners share the losing side proportionally after fees. Follow the stake distribution or share a pool as a Solana Action. [Example pool](https://sledge.live/pool/3GTcEoLqC6whs5ShsMXpX9a1YPA4rY3wtMwFeecBLHYw)
 - **Co-own a parlay.** Combine 2–10 questions and choose whether every pick must hit or the highest score wins. Up to five owners can fund one ticket. The program locks the ticket when everyone pays and splits any prize by contribution.
+- **Follow your picks.** Expand pool and parlay receipts in My Predictions, respond to invites and funding requests in Activity, and manage wallets and preferences in Account.
 - **Watch together.** Matchday watch-alongs combine video, a cricket scorecard, chat, reactions and host-created quick pools. Public Explore also lists pools, parlays, and replay rooms.
 
 ## How settlement works
 
-Users sign in and approve transactions with their Solana wallets. A fee-paying relayer can top up eligible wallets with test USDC. Custom results are proposed by the creator. For supported football pools, Sledge reads football-data.org and commits an evidence hash on-chain. Participants can object, with disputes handled by an arbiter. A scheduled keeper uses Helius RPC to finalize pools and send payouts from program-controlled vaults.
+Users can sign in with Google or a supported Solana wallet and approve payments from their funding wallet. A fee-paying relayer can top up eligible wallets with test USDC. Custom results are proposed by the creator. For supported football pools, Sledge reads football-data.org and commits an evidence hash on-chain. Participants can object, with disputes handled by an arbiter. A scheduled keeper uses Helius RPC to finalize pools and send payouts from program-controlled vaults.
 
 ## Verified on devnet
 
